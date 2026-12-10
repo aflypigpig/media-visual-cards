@@ -8,6 +8,14 @@
 
 ---
 
+## 🎨 样例效果预览
+
+以下 16:9 横版信息图由本 Skill 的暖米纸点阵手绘编辑部风规范直接生成，并通过逐字视觉质检：
+
+![Sample Card](examples/sample-card.png)
+
+---
+
 ## 🌟 核心理念与设计语言
 
 在自媒体内容中，配图如果风格割裂、字体杂乱，会大幅拉低文章的说服力与完读率。本工作流基于 **「统一视觉设计语言 + AI 信息图与真实截图分流 + 独立纯文本视觉 QA」**，实现高质量配图工业化交付：
@@ -41,6 +49,8 @@ media-visual-cards/
 ├── SKILL.md                          # Agent Skill 完整规约（Claude / Cursor / Agent 编排标准）
 ├── README.md                         # 项目说明与使用指南
 ├── LICENSE                           # MIT 许可证
+├── examples/
+│   └── sample-card.png               # 暖米纸点阵编辑部风 16:9 横版样例卡片
 ├── references/
 │   └── prompt-templates.md           # 经过实测验证的 0 错字 AI 信息图 Prompt 模板库
 └── scripts/
